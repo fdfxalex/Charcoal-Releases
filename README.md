@@ -4,12 +4,11 @@ A node-graph editor for image and FX processing on Windows: flipbooks, optical f
 
 This repository holds the downloads only. Get the latest build from **[Releases](../../releases)**.
 
-## Running it
+## Run
 
 1. Download the `.zip` from the latest release.
 2. Unzip it anywhere and run `Charcoal.exe`. Keep the `assets` folder next to it.
 
-Nothing is installed: the Visual C++ runtime it needs is included.
 
 ## Requirements
 
